@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ESPAN ACADEMY | Welcome</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="landing.css">
+</head>
+<body class="landing-body">
+
+  <!-- FULL-SCREEN SCHOOL IMAGE BACKGROUND -->
+  <div class="landing-bg"></div>
+  <div class="landing-overlay"></div>
+
+  <div class="landing-wrapper">
+
+    <!-- BRAND -->
+    <div class="landing-brand">
+      <i class="fas fa-school"></i>
+      <div class="landing-brand-text">
+        <span class="brand-main">ESPAN</span>
+        <span class="brand-sub">ACADEMY</span>
+      </div>
+    </div>
+
+    <!-- HERO TEXT -->
+    <div class="landing-hero">
+      <span class="landing-badge"><i class="fas fa-bullhorn"></i> 2027 Admissions Now Open</span>
+      <h1>Welcome to <span>ESPAN ACADEMY</span></h1>
+      <p>ECDE Level &amp; Grades 1, 2, 3 — Nakuru, Kenya<br>Nurturing little minds, building bright futures.</p>
+    </div>
+
+    <!-- ACTION BUTTONS -->
+    <div class="landing-actions">
+      <button class="landing-btn landing-btn-primary" id="guestBtn">
+        <i class="fas fa-user"></i> Continue as Guest
+      </button>
+      <button class="landing-btn landing-btn-outline" id="studentBtn">
+        <i class="fas fa-graduation-cap"></i> Student Login
+      </button>
+    </div>
+
+    <!-- STUDENT LOGIN MODAL -->
+    <div class="login-modal" id="loginModal" aria-hidden="true">
+      <div class="login-modal-card">
+        <button class="login-close" id="closeModal" aria-label="Close">&times;</button>
+        <div class="login-icon"><i class="fas fa-graduation-cap"></i></div>
+        <h2>Student Login</h2>
+        <p class="login-sub">Enter your details to access the student portal.</p>
+        <form id="studentLoginForm">
+          <div class="form-group">
+            <label for="studentId">Student ID / Admission No.</label>
+            <div class="input-wrap">
+              <i class="fas fa-id-card"></i>
+              <input type="text" id="studentId" placeholder="e.g. ESP-2027-001" required>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="studentPass">Password</label>
+            <div class="input-wrap">
+              <i class="fas fa-lock"></i>
+              <input type="password" id="studentPass" placeholder="Enter your password" required>
+            </div>
+          </div>
+          <div class="login-error" id="loginError">
+            <i class="fas fa-exclamation-circle"></i> <span></span>
+          </div>
+          <button type="submit" class="login-submit">
+            <i class="fas fa-sign-in-alt"></i> Login to Portal
+          </button>
+          <p class="login-help">Forgot password? Contact the school office.</p>
+        </form>
+      </div>
+    </div>
+
+  </div>
+
+  <footer class="landing-footer">
+    <p>© 2025 ESPAN ACADEMY · Mawanga–Murunyu Rd, Nakuru · Behind Vineyard, next to BVC Church</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
